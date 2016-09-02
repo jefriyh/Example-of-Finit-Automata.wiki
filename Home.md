@@ -1,2 +1,1 @@
-Welcome to the Example-of-Finit-Automata wiki!
-![Bagan Finit Automata SMTI07](https://drive.google.com/open?id=0B3IP0unXEJ4zaC1zd0tIc1ptODQ)
+![Bagan Finit Automata SMTI07](https://lh6.googleusercontent.com/FoO6r1AVuoEGqQ-dYjuLE08viyr5laFh7b6XYp1VKbfKNaGBVqvbI62EalR-hjWB3sJvBByF4mRrAcM=w1366-h666-rw)
