@@ -1,1 +1,1 @@
-![Bagan Finit Automata SMTI07](https://lh6.googleusercontent.com/FoO6r1AVuoEGqQ-dYjuLE08viyr5laFh7b6XYp1VKbfKNaGBVqvbI62EalR-hjWB3sJvBByF4mRrAcM=w1366-h666-rw)
+![Bagan Finit Automata SMTI07](https://lh4.googleusercontent.com/7_-E8MVe-qyAIaIdKG5sMJUWtIr2MdzeU4jRAY2DX9iKfLD4SpgBznPWtxnilSmCuC3DJOPcSsmgLMk=w1366-h666-rw)
